@@ -11,7 +11,7 @@ The same engine will power the rules, the bots, the game analysis and the coach.
 - Castling, en passant, promotion, pins and checks
 - Checkmate, stalemate, threefold repetition, the 50-move rule, insufficient material, resignation, draw by agreement and timeouts
 - FEN import and export, and undoing moves
-- A simple bot that looks two moves ahead and only counts material
+- A simple bot that looks two moves ahead and only counts material (it still lives in the game code, not in the engine)
 
 ## How I check it is correct
 

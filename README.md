@@ -4,7 +4,7 @@ A chess game for Roblox, built on a chess engine I'm writing from scratch in Lua
 
 This repo is where I share the idea, the roadmap and my progress. The game itself is still early.
 
-**Status:** first playable prototype (2D board, play against yourself or a simple bot).
+**Status:** playable prototype. 2D board with animations, sounds and piece skins; play against yourself or a simple bot.
 
 ## Why I'm making this
 

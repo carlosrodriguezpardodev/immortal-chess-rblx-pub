@@ -8,9 +8,10 @@ For what has already been done, see the [changelog](CHANGELOG.md).
 ### Phase 0: Foundations (in progress)
 - [x] Rules engine with full chess rules
 - [x] Perft test suite
-- [x] 2D board (placeholder pieces for now)
+- [x] 2D board with animations and sounds
 - [x] Local games on one device
-- [ ] Piece art and a layout tuned for phone, PC and console
+- [x] Piece art, with several skins
+- [ ] Layout tuned for phone, PC and console
 
 ### Phase 1: First playable version
 - [ ] Online games against random players, with matchmaking across servers

@@ -2,22 +2,31 @@
 
 Progress notes, newest first. Each entry says what changed and what is still missing.
 
-## December 21, 2026: first playable prototype
+## December 21, 2026: from rules engine to a playable board
 
-The rules engine is done: it generates every legal move, including castling,
-en passant and promotion, and detects checkmate, stalemate, repetition, the
-50-move rule and insufficient material. I verified it with perft tests, which
-count every possible move sequence and compare the totals with published
-results. It matches on all 7 standard positions (4,865,609 from the starting
-board at depth 5).
+Everything below was done in one day.
 
-On top of it there is now a playable 2D board: you can play against yourself
-or against a simple bot, see the legal moves for each piece, undo moves and
-flip the board.
+**The engine.** The rules engine is done: it generates every legal move,
+including castling, en passant and promotion, and detects checkmate,
+stalemate, repetition, the 50-move rule and insufficient material. I verified
+it with perft tests, which count every possible move sequence and compare the
+totals with published results. It matches on all 7 standard positions
+(4,865,609 from the starting board at depth 5).
 
-**Still missing:** the pieces are placeholder letters, the bot only looks two
-moves ahead (so it is weak), promotion always gives a queen, nothing is
-validated on a server yet and there are no clocks.
+**The board.** On top of it there is a playable 2D board:
+- Click or drag a piece to select it and see its legal moves; dropping a piece
+  on an illegal square sends it back.
+- Moves slide with a trail and a landing ripple, and captured pieces grow and
+  fade. The legal-move hints fade in and out.
+- Undo plays the move backwards, and speeds up if you press it repeatedly.
+- Promotion picker, castling and en passant.
+- Sound effects for moves, captures, check, promotion, castling and game over.
+- Four piece skins, one of them generated with AI and the rest drawn by hand.
+- Play against yourself, or against a simple bot as White or Black.
 
-**Next:** piece art, choosing the promotion piece, server-side move
-validation, a stronger bot built on the same engine, and clocks.
+**Still missing:** the bot only looks two moves ahead, so it is weak. Nothing
+is validated on a server yet, and there are no clocks, move list or menus. I
+have not tuned the layout for phones or consoles.
+
+**Next:** server-side move validation, clocks and a move list, menus, and a
+stronger bot built on the same engine.
