@@ -32,13 +32,33 @@ How it works, at least for now:
 
 To be clear about its limits: Luau scripts run with limited computing power, so this engine won't come close to Stockfish. My goal is a solid engine for beginner and intermediate players, and analysis that catches the mistakes most of us actually make. I'll post its estimated strength once I can measure it properly.
 
+## Progress
+
+**December 21, 2026: first playable prototype**
+
+The rules engine is done: it generates every legal move, including castling,
+en passant and promotion, and detects checkmate, stalemate, repetition, the
+50-move rule and insufficient material. I verified it with perft tests, which
+count every possible move sequence and compare the totals with published
+results. It matches on all 7 standard positions (4,865,609 from the starting
+board at depth 5).
+
+On top of it there is now a playable 2D board: you can play against yourself
+or against a simple bot, see the legal moves for each piece, undo moves and
+flip the board. The pieces are still placeholder letters and the bot only
+looks two moves ahead, so it is weak.
+
+Next up: piece art, choosing the promotion piece, move validation on the
+server, a stronger bot built on the same engine, and clocks.
+
 ## Roadmap
 
-### Phase 0: Foundations (next)
-- [ ] Rules engine with full chess rules
-- [ ] Perft test suite
-- [ ] 2D board that works well on phone, PC and console
-- [ ] Local games on one device
+### Phase 0: Foundations (in progress)
+- [x] Rules engine with full chess rules
+- [x] Perft test suite
+- [x] 2D board (placeholder pieces for now)
+- [x] Local games on one device
+- [ ] Piece art and a layout tuned for phone, PC and console
 
 ### Phase 1: First playable version
 - [ ] Online games against random players, with matchmaking across servers
