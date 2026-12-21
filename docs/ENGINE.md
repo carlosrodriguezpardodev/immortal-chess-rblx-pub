@@ -13,6 +13,14 @@ The same engine will power the rules, the bots, the game analysis and the coach.
 - FEN import and export, and undoing moves
 - A simple bot that looks two moves ahead and only counts material (it still lives in the game code, not in the engine)
 
+## Under the hood
+
+- **0x88 board:** a 16x8 array where `square & 0x88` tells in one operation whether a square is off the board. It keeps move generation simple and fast.
+- **Packed moves:** each move is a single integer (from, to, promotion, flags), so move lists stay cheap in Luau.
+- **Make and unmake:** moves are played and undone on one position, with no copying. This is what a search needs later.
+- **Pure Luau:** the engine has no Roblox dependencies, so the same code runs on the server, on the client and in the test runner.
+- **Tests outside Studio:** the suite runs with Lune from the command line, so correctness is checked without opening Roblox.
+
 ## How I check it is correct
 
 Chess rules have a lot of special cases, so I test the move generator with **perft**. Perft counts every

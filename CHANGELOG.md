@@ -21,7 +21,7 @@ totals with published results. It matches on all 7 standard positions
 - Undo plays the move backwards, and speeds up if you press it repeatedly.
 - Promotion picker, castling and en passant.
 - Sound effects for moves, captures, check, promotion, castling and game over.
-- Four piece skins, one of them generated with AI and the rest drawn by hand.
+- Four piece skins. All the piece art was generated and edited with AI, using ComfyUI running locally on my PC.
 - Play against yourself, or against a simple bot as White or Black.
 
 **Still missing:** the bot only looks two moves ahead, so it is weak. Nothing

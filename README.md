@@ -20,6 +20,14 @@ The part I'm most excited about is that the game doesn't use Stockfish or any ot
 
 It's not going to rival Stockfish, and I'm upfront about that. The goal is a solid engine for beginner and intermediate players. Read more in [docs/ENGINE.md](docs/ENGINE.md).
 
+## Built with
+
+- **Luau** for everything, including a chess engine written from scratch (0x88 board, packed integer moves, make/unmake search-ready design)
+- **Perft testing** to prove the move generator is correct, run with **Lune** outside Roblox Studio
+- **Rojo and Git**, so the whole game lives in source files instead of a single Studio place
+- **ComfyUI running locally on my PC** to generate and edit all the piece art with AI
+- AI-assisted development, directed and reviewed by me
+
 ## Where to look
 
 | | |
