@@ -3,7 +3,7 @@
 Immortal Chess runs on a chess engine I'm writing from scratch in Luau. It doesn't use Stockfish or any
 other existing engine: Roblox can't run them, and I wanted to build my own.
 
-The same engine will power the rules, the bots, the game analysis and the coach.
+The same engine powers the rules, the bots, the game review and the coach.
 
 ## What works today
 
@@ -11,7 +11,8 @@ The same engine will power the rules, the bots, the game analysis and the coach.
 - Castling, en passant, promotion, pins and checks
 - Checkmate, stalemate, threefold repetition, the 50-move rule, insufficient material, resignation, draw by agreement and timeouts
 - FEN import and export, and undoing moves
-- A simple bot that looks two moves ahead and only counts material (it still lives in the game code, not in the engine)
+- Alpha-beta search with iterative deepening, check extensions and killer moves, following captures past the last level
+- Six bots, and game review that grades each move (brilliant, best, good, inaccuracy, mistake, blunder)
 
 ## Under the hood
 
@@ -32,11 +33,8 @@ at depth 5.
 
 ## What is planned
 
-- Minimax search with alpha-beta pruning and move ordering
-- A hand-written evaluation function (material, piece positions, king safety, pawn structure)
-- Bots at different levels, from beginner to intermediate
-- Game analysis that labels each move (brilliant, best, good, inaccuracy, mistake, blunder)
-- A coach that gives hints while you play
+- A stronger evaluation function (piece positions, king safety, pawn structure)
+- A measured estimate of each bot's playing strength
 
 ## Limits
 

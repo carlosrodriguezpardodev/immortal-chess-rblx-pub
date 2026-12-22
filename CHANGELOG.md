@@ -2,6 +2,24 @@
 
 Progress notes, newest first. Each entry says what changed and what is still missing.
 
+## December 22, 2026: from a board to a full game
+
+**Play.** Online games in bullet, blitz and rapid with server clocks and
+server-checked moves, a separate Elo for each, 14 ranks, rankings and friend
+challenges. When a queue is quiet, a computer opponent steps in (you can turn
+this off in Settings). Six bots and a coach that explains your mistakes.
+
+**Review.** Every move gets a grade, with an evaluation bar, a best-move arrow
+and a free analysis board. The search behind it is part of my own engine.
+
+**Around the game.** A new menu and visual identity, a shop with piece sets,
+boards, coins and mystery boxes, daily rewards and missions, music, and
+automatic translation into 17 languages. Consoles are out of scope for now:
+the game is for PC and mobile.
+
+**Not tested yet:** games between two real players, matchmaking across servers,
+saved progress between visits, real purchases and the phone layout.
+
 ## December 21, 2026: from rules engine to a playable board
 
 Everything below was done in one day.

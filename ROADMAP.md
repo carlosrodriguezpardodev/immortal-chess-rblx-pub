@@ -5,39 +5,37 @@ For what has already been done, see the [changelog](CHANGELOG.md).
 
 **Legend:** `[x]` done, `[ ]` not yet.
 
-### Phase 0: Foundations (in progress)
+### Phase 0: Foundations (done)
 - [x] Rules engine with full chess rules
 - [x] Perft test suite
 - [x] 2D board with animations and sounds
 - [x] Local games on one device
 - [x] Piece art, with several skins
-- [ ] Layout tuned for phone, PC and console
 
-### Phase 1: First playable version
-- [ ] Online games against random players, with matchmaking across servers
-- [ ] Private games with friends
-- [ ] Bots at a few difficulty levels
-- [ ] Bullet, Blitz and Rapid time controls
-- [ ] Rating with Glicko-2
-- [ ] Moves and clocks checked by the server, so you can't cheat by editing the client
-- [ ] Reconnect after a disconnect, resign, offer a draw
+### Phase 1: First playable version (testing)
+- [x] Online games against other players, with moves and clocks checked by the server
+- [x] Bullet, blitz and rapid, each with its own Elo rating
+- [x] Six bots
+- [x] Resign, draw offers and reconnecting
+- [x] Challenges between friends and matchmaking across servers (built, not tested yet)
+- [ ] Test online play with real players
+- [ ] Test the mobile layout on phones
 
 ### Phase 2: Analysis and coach
-- [ ] Game review for every finished game, free and unlimited
-- [ ] Move labels: brilliant, best, good, inaccuracy, mistake, blunder
-- [ ] Evaluation bar and best-move suggestions
-- [ ] Coach mode with hints during the game
+- [x] Game review, free and unlimited
+- [x] Move labels: brilliant, best, good, inaccuracy, mistake, blunder
+- [x] Evaluation bar, best-move arrow and free analysis board
+- [x] Coach mode with explanations during the game
+- [ ] A stronger engine
 
 ### Phase 3: Progression
-- [ ] Ranks from Bronze to Grandmaster
-- [ ] Daily and weekly missions
-- [ ] Rewards for playtime and daily streaks
-- [ ] Levels and leaderboards
+- [x] 14 ranks, from Wood to Grand Legend
+- [x] Daily missions, daily rewards and playtime rewards
+- [x] Rankings
 
 ### Phase 4: Shop and battle pass
-- [ ] Piece sets, boards and move effects
+- [x] Piece sets and boards, coins and mystery boxes with listed odds
 - [ ] Seasonal battle pass with a free track
-- [ ] Cosmetic only. Nothing you buy will help you win.
 
 ### Phase 5: Tournaments
 - [ ] Arena and Swiss tournaments
@@ -51,6 +49,6 @@ Puzzles, lessons for beginners, Chess960, clubs, spectating top games, translati
 
 - Roblox and Luau
 - Custom chess engine, see [docs/ENGINE.md](docs/ENGINE.md)
-- Glicko-2 rating
+- Elo rating
 - `MemoryStoreService` and `TeleportService` for cross-server matchmaking
 - `DataStoreService` for profiles, ratings and items

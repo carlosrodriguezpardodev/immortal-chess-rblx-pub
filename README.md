@@ -1,10 +1,24 @@
 # ♟ Immortal Chess
 
+![Immortal Chess](images/banner.jpg)
+
 A chess game for Roblox, built on a chess engine I'm writing from scratch in Luau.
 
-This repo is where I share the idea, the roadmap and my progress. The game itself is still early.
+This repo is where I share the idea, the roadmap and my progress. The game is for PC and mobile and is still in development.
 
-**Status:** playable prototype. 2D board with animations, sounds and piece skins; play against yourself or a simple bot.
+**Status:** in development, being prepared for testers.
+
+## The game today
+
+- Online games in bullet, blitz and rapid, each with its own Elo, and 14 ranks from Wood to Grand Legend
+- Computer opponents step in when a queue is quiet
+- Six bots and a coach that explains your mistakes
+- Game review with move grades, free and unlimited
+- Piece and board skins, daily rewards and missions
+
+![Main menu](images/menu.jpg)
+
+![Item shop](images/shop.jpg)
 
 ## Why I'm making this
 
@@ -16,16 +30,17 @@ The name comes from the *Immortal Game*, the famous game Adolf Anderssen won in 
 
 ## The engine
 
-The part I'm most excited about is that the game doesn't use Stockfish or any other existing engine. I'm writing my own, from scratch, in Luau. It already knows every rule of chess and passes the standard perft tests, which count millions of move sequences and compare them with published results.
+The part I'm most excited about is that the game doesn't use Stockfish or any other existing engine. I'm writing my own, from scratch, in Luau. It knows every rule of chess, passes the standard perft tests, and also searches for moves: it powers the bots, the coach and the game review.
 
 It's not going to rival Stockfish, and I'm upfront about that. The goal is a solid engine for beginner and intermediate players. Read more in [docs/ENGINE.md](docs/ENGINE.md).
 
 ## Built with
 
-- **Luau** for everything, including a chess engine written from scratch (0x88 board, packed integer moves, make/unmake search-ready design)
+- **Luau** for everything, including a chess engine written from scratch (0x88 board, packed integer moves, make/unmake, alpha-beta search)
 - **Perft testing** to prove the move generator is correct, run with **Lune** outside Roblox Studio
 - **Rojo and Git**, so the whole game lives in source files instead of a single Studio place
-- **ComfyUI running locally on my PC** to generate and edit all the piece art with AI
+- **ComfyUI running locally on my PC** to generate and edit piece art and menu illustrations with AI
+- **ChatGPT** for the promotional thumbnails
 - AI-assisted development, directed and reviewed by me
 
 ## Where to look
