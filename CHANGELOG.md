@@ -2,6 +2,35 @@
 
 Progress notes, newest first. Each entry says what changed and what is still missing.
 
+## December 23, 2026: deeper analysis, a battle pass and more ways to play
+
+**A stronger engine.** Game review now runs on a new, deeper search that I
+added next to the rules engine. It recognises named openings, and for the best
+and worst moves it explains why, using only what is on the board and in the
+line it calculated. Moves have their own grades: Immortal, Masterful, Solid,
+Shaky, Slip and Disaster.
+
+**Smarter bots and coach.** Bots no longer play random moves: they search and
+then make mistakes that fit their level. The coach says what each move does in
+plain words.
+
+**Progression and cosmetics.** A free seasonal battle pass with 30 levels,
+capture effects with their own sounds, win streaks, holiday gifts and a
+guaranteed new item after several duplicates in a row.
+
+**Playing with people.** Rematches, friend challenges across servers, voice
+chat only with your opponent, fairer matchmaking and a way to report suspected
+cheating, which the engine checks before anyone reviews it.
+
+**Just for fun.** Popensi Patrov Chess, a separate mode with its own silly
+rules.
+
+**Also new.** A move list, a viewer for earlier moves during a game, and
+Spanish texts written by hand.
+
+**Not tested yet:** games, voice chat and matchmaking between two real
+players, real purchases and the phone layout.
+
 ## December 22, 2026: from a board to a full game
 
 **Play.** Online games in bullet, blitz and rapid with server clocks and

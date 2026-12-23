@@ -12,9 +12,11 @@ This repo is where I share the idea, the roadmap and my progress. The game is fo
 
 - Online games in bullet, blitz and rapid, each with its own Elo, and 14 ranks from Wood to Grand Legend
 - Computer opponents step in when a queue is quiet
-- Six bots and a coach that explains your mistakes
-- Game review with move grades, free and unlimited
-- Piece and board skins, daily rewards and missions
+- Six bots and a coach that explains what each move does
+- Game review, free and unlimited: move grades, named openings and the reason behind the best and worst moves
+- A free battle pass, piece and board skins, capture effects, daily rewards and missions
+- Rematches, friend challenges and voice chat with your opponent
+- Popensi Patrov Chess, an extra mode with silly rules
 
 ![Main menu](images/menu.jpg)
 

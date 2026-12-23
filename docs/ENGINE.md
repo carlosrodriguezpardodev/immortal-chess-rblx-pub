@@ -11,8 +11,10 @@ The same engine powers the rules, the bots, the game review and the coach.
 - Castling, en passant, promotion, pins and checks
 - Checkmate, stalemate, threefold repetition, the 50-move rule, insufficient material, resignation, draw by agreement and timeouts
 - FEN import and export, and undoing moves
-- Alpha-beta search with iterative deepening, check extensions and killer moves, following captures past the last level
-- Six bots, and game review that grades each move (brilliant, best, good, inaccuracy, mistake, blunder)
+- Alpha-beta search with iterative deepening, used by the six bots, which make mistakes that fit their level
+- A second, deeper search for game review: its own compact board, a table of known positions, null moves, late move reductions, killer and history moves, and captures followed to the end
+- An evaluation of material and piece placement for the middlegame and the endgame, using the public PeSTO tables
+- Game review that grades each move, names the opening and explains the best and worst moves
 
 ## Under the hood
 
@@ -28,12 +30,12 @@ Chess rules have a lot of special cases, so I test the move generator with **per
 legal move sequence from a position to a given depth and compares the total with published results. If
 anything is wrong with castling, en passant, promotion, pins or checks, the numbers don't match.
 
-It currently matches all 7 standard test positions, for example 4,865,609 positions from the starting board
+The rules engine currently matches all 7 standard test positions, for example 4,865,609 positions from the starting board
 at depth 5.
 
 ## What is planned
 
-- A stronger evaluation function (piece positions, king safety, pawn structure)
+- A richer evaluation function (king safety, pawn structure)
 - A measured estimate of each bot's playing strength
 
 ## Limits

@@ -17,7 +17,9 @@ For what has already been done, see the [changelog](CHANGELOG.md).
 - [x] Bullet, blitz and rapid, each with its own Elo rating
 - [x] Six bots
 - [x] Resign, draw offers and reconnecting
-- [x] Challenges between friends and matchmaking across servers (built, not tested yet)
+- [x] Challenges between friends, rematches and matchmaking across servers (built, not tested yet)
+- [x] Voice chat with your opponent (built, not tested yet)
+- [x] Reports for suspected cheating
 - [ ] Test online play with real players
 - [ ] Test the mobile layout on phones
 
@@ -26,7 +28,8 @@ For what has already been done, see the [changelog](CHANGELOG.md).
 - [x] Move labels: brilliant, best, good, inaccuracy, mistake, blunder
 - [x] Evaluation bar, best-move arrow and free analysis board
 - [x] Coach mode with explanations during the game
-- [ ] A stronger engine
+- [x] A stronger search for game review, with openings and explanations
+- [ ] Measure the playing strength of the engine and the bots
 
 ### Phase 3: Progression
 - [x] 14 ranks, from Wood to Grand Legend
@@ -35,7 +38,11 @@ For what has already been done, see the [changelog](CHANGELOG.md).
 
 ### Phase 4: Shop and battle pass
 - [x] Piece sets and boards, coins and mystery boxes with listed odds
-- [ ] Seasonal battle pass with a free track
+- [x] Seasonal battle pass, free for everyone
+- [x] Capture effects
+
+### Extra modes
+- [x] Popensi Patrov Chess, a mode with joke rules
 
 ### Phase 5: Tournaments
 - [ ] Arena and Swiss tournaments
