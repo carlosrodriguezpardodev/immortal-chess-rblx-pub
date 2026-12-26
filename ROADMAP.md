@@ -12,7 +12,7 @@ For what has already been done, see the [changelog](CHANGELOG.md).
 - [x] Local games on one device
 - [x] Piece art, with several skins
 
-### Phase 1: First playable version (testing)
+### Phase 1: First playable version (done)
 - [x] Online games against other players, with moves and clocks checked by the server
 - [x] Bullet, blitz and rapid, each with its own Elo rating
 - [x] Six bots
@@ -20,8 +20,8 @@ For what has already been done, see the [changelog](CHANGELOG.md).
 - [x] Challenges between friends, rematches and matchmaking across servers (built, not tested yet)
 - [x] Voice chat with your opponent (built, not tested yet)
 - [x] Reports for suspected cheating
-- [ ] Test online play with real players
-- [ ] Test the mobile layout on phones
+- [x] Online play tested
+- [x] Mobile layout tested
 
 ### Phase 2: Analysis and coach
 - [x] Game review, free and unlimited
@@ -32,13 +32,16 @@ For what has already been done, see the [changelog](CHANGELOG.md).
 - [ ] Measure the playing strength of the engine and the bots
 
 ### Phase 3: Progression
-- [x] 14 ranks, from Wood to Grand Legend
+- [x] 15 ranks, from Wood to Immortal
+- [x] Puzzles, with a puzzle of the day and their ranking
+- [x] Watching friends and ranked players
 - [x] Daily missions, daily rewards and playtime rewards
 - [x] Rankings
 
-### Phase 4: Shop and battle pass
+### Phase 4: Shop and season pass
 - [x] Piece sets and boards, coins and mystery boxes with listed odds
-- [x] Seasonal battle pass, free for everyone
+- [x] Season pass, free for everyone
+- [x] Optional VIP pass
 - [x] Capture effects
 
 ### Extra modes
@@ -50,7 +53,7 @@ For what has already been done, see the [changelog](CHANGELOG.md).
 - [ ] Private tournaments for friends and clubs
 
 ### Later, maybe
-Puzzles, lessons for beginners, Chess960, clubs, spectating top games, translations.
+Lessons for beginners, Chess960 and clubs.
 
 ## Tech
 

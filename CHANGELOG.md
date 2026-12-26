@@ -2,7 +2,29 @@
 
 Progress notes, newest first. Each entry says what changed and what is still missing.
 
-## December 23, 2026: deeper analysis, a battle pass and more ways to play
+## December 26, 2026: puzzles, spectating and a lot more to collect
+
+**Puzzles.** More than 3,000 positions from the
+[Lichess puzzle database](https://database.lichess.org/#puzzles) (CC0), by
+rating and theme, with a puzzle of the day and their own ranking.
+
+**Watching.** Watch friends and ranked players while they play, see how many
+are watching you and cheer with confetti.
+
+**Collecting.** New piece sets, boards and capture effects, a new mythic
+rarity with its own sounds and animations, a featured bundle and an optional
+VIP pass. The season pass has many more missions.
+
+**Playing.** A new top rank, Immortal. The bots were rebalanced because they
+played stronger than their rating showed, and draw offers are now a card in
+the side panel.
+
+**Popensi Patrov Chess** grew: more rules, animated scenes and a host who
+comments on the game.
+
+**Tested.** Online play and the mobile layout are tested and working.
+
+## December 23, 2026: deeper analysis, a season pass and more ways to play
 
 **A stronger engine.** Game review now runs on a new, deeper search that I
 added next to the rules engine. It recognises named openings, and for the best
@@ -14,7 +36,7 @@ Shaky, Slip and Disaster.
 then make mistakes that fit their level. The coach says what each move does in
 plain words.
 
-**Progression and cosmetics.** A free seasonal battle pass with 30 levels,
+**Progression and cosmetics.** A free season pass with 30 levels,
 capture effects with their own sounds, win streaks, holiday gifts and a
 guaranteed new item after several duplicates in a row.
 

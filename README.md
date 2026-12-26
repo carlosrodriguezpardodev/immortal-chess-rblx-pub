@@ -10,17 +10,21 @@ This repo is where I share the idea, the roadmap and my progress. The game is fo
 
 ## The game today
 
-- Online games in bullet, blitz and rapid, each with its own Elo, and 14 ranks from Wood to Grand Legend
+- Online games in bullet, blitz and rapid, each with its own Elo, and 15 ranks from Wood to Immortal
 - Computer opponents step in when a queue is quiet
 - Six bots and a coach that explains what each move does
 - Game review, free and unlimited: move grades, named openings and the reason behind the best and worst moves
-- A free battle pass, piece and board skins, capture effects, daily rewards and missions
+- Puzzles from the Lichess database, with a puzzle of the day
+- Watching friends and ranked players live
+- A free season pass, piece and board skins, capture effects, daily rewards and missions
 - Rematches, friend challenges and voice chat with your opponent
 - Popensi Patrov Chess, an extra mode with silly rules
 
 ![Main menu](images/menu.jpg)
 
 ![Item shop](images/shop.jpg)
+
+![Season pass](images/season-pass.jpg)
 
 ## Why I'm making this
 
